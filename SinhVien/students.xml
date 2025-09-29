@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<students>
+  <student>
+    <mssv>2110001</mssv>
+    <hotenlot>Nguyen Van</hotenlot>
+    <ten>An</ten>
+    <lop>K21-CNTT1</lop>
+    <ngaysinh>15/03/2002</ngaysinh>
+    <cmnd>598665157</cmnd>
+    <sdt>981571248</sdt>
+    <email>an.nguyen@school.edu.vn</email>
+    <monhocdk>Mạng máy tính,Hệ điều hành,Lập trình CSDL,Lập trình mạng,Đồ án cơ sở,Phương trình NCKH,Lập trình trên thiết bị di động,An toàn và bảo mật thông tin hệ thống</monhocdk>
+  </student>
+  <student>
+    <mssv>2110002</mssv>
+    <hotenlot>Tran Thi</hotenlot>
+    <ten>Bich</ten>
+    <lop>K21-CNTT2</lop>
+    <ngaysinh>22/07/2001</ngaysinh>
+    <cmnd>465135698</cmnd>
+    <sdt>971747181</sdt>
+    <email>bich.tran@school.edu.vn</email>
+    <monhocdk>Đồ án cơ sở,Phương trình NCKH,An toàn và bảo mật thông tin hệ thống</monhocdk>
+  </student>
+  <student>
+    <mssv>2110003</mssv>
+    <hotenlot>Le Hoang</hotenlot>
+    <ten>Phuc</ten>
+    <lop>K21-CNTT3</lop>
+    <ngaysinh>05/12/2002</ngaysinh>
+    <cmnd>645841313</cmnd>
+    <sdt>975221648</sdt>
+    <email>phuc.le@school.edu.vn</email>
+    <monhocdk>Mạng máy tính,Hệ điều hành,Lập trình CSDL,Lập trình mạng,Đồ án cơ sở,Phương trình NCKH,Lập trình trên thiết bị di động,An toàn và bảo mật thông tin hệ thống</monhocdk>
+  </student>
+  <student>
+    <mssv>2110004</mssv>
+    <hotenlot>Pham Minh</hotenlot>
+    <ten>Chau</ten>
+    <lop>K21-CNTT4</lop>
+    <ngaysinh>30/01/2003</ngaysinh>
+    <cmnd>658161334</cmnd>
+    <sdt>931445587</sdt>
+    <email>chau.pham@school.edu.vn</email>
+    <monhocdk>Mạng máy tính,Hệ điều hành</monhocdk>
+  </student>
+  <student>
+    <mssv>2110005</mssv>
+    <hotenlot>Do Quang</hotenlot>
+    <ten>Huy</ten>
+    <lop>K21-CNTT1</lop>
+    <ngaysinh>09/09/2001</ngaysinh>
+    <cmnd>125787718</cmnd>
+    <sdt>971587120</sdt>
+    <email>huy.do@school.edu.vn</email>
+    <monhocdk>Mạng máy tính,Hệ điều hành</monhocdk>
+  </student>
+</students>

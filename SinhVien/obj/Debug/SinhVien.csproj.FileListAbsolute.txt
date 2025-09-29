@@ -1,0 +1,21 @@
+Z:\SinhVien\SinhVien\bin\Debug\SinhVien.exe.config
+Z:\SinhVien\SinhVien\bin\Debug\SinhVien.exe
+Z:\SinhVien\SinhVien\bin\Debug\SinhVien.pdb
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.AssemblyReference.cache
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.Form1.resources
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.Properties.Resources.resources
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.GenerateResource.cache
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.CoreCompileInputs.cache
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.exe
+Z:\SinhVien\SinhVien\obj\Debug\SinhVien.pdb
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.AssemblyReference.cache
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.exe.config
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.Form1.resources
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.Properties.Resources.resources
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.GenerateResource.cache
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.csproj.CoreCompileInputs.cache
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.exe
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\obj\Debug\SinhVien.pdb
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\bin\Debug\SinhVien.exe.config
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\bin\Debug\SinhVien.exe
+E:\Bài tập - Ứng dụng WinForm\SinhVien\SinhVien\bin\Debug\SinhVien.pdb

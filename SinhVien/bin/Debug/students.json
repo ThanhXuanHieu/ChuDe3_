@@ -1,0 +1,82 @@
+[
+  {
+    "MSSV": "2110001",
+    "HoTenLot": "Nguyen Van",
+    "Ten": "An",
+    "Lop": "K21-CNTT1",
+    "NgaySinh": "15/03/2002",
+    "CMND": 598665157,
+    "SDT": 981571248,
+    "Email": "an.nguyen@school.edu.vn",
+    "MonHocDK": [
+      "Mạng máy tính",
+      "Hệ điều hành",
+      "Đồ án cơ sở",
+      "Phương trình NCKH",
+      "Lập trình trên thiết bị di động",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2110002",
+    "HoTenLot": "Tran Thi",
+    "Ten": "Bich",
+    "Lop": "K21-CNTT2",
+    "NgaySinh": "22/07/2001",
+    "CMND": 465135698,
+    "SDT": 971747181,
+    "Email": "bich.tran@school.edu.vn",
+    "MonHocDK": [
+      "Đồ án cơ sở",
+      "Phương trình NCKH",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2110003",
+    "HoTenLot": "Le Hoang",
+    "Ten": "Phuc",
+    "Lop": "K21-CNTT3",
+    "NgaySinh": "05/12/2002",
+    "CMND": 645841313,
+    "SDT": 975221648,
+    "Email": "phuc.le@school.edu.vn",
+    "MonHocDK": [
+      "Đồ án cơ sở",
+      "Phương trình NCKH"
+    ]
+  },
+  {
+    "MSSV": "2110004",
+    "HoTenLot": "Pham Minh",
+    "Ten": "Chau",
+    "Lop": "K21-CNTT4",
+    "NgaySinh": "30/01/2003",
+    "CMND": 658161334,
+    "SDT": 931445587,
+    "Email": "chau.pham@school.edu.vn",
+    "MonHocDK": [
+      "Đồ án cơ sở",
+      "Phương trình NCKH",
+      "An toàn và bảo mật hệ thống"
+    ]
+  },
+  {
+    "MSSV": "2110005",
+    "HoTenLot": "Do Quang",
+    "Ten": "Huy",
+    "Lop": "K21-CNTT1",
+    "NgaySinh": "09/09/2001",
+    "CMND": 125787718,
+    "SDT": 971587120,
+    "Email": "huy.do@school.edu.vn",
+    "MonHocDK": [
+      "Mạng máy tính",
+      "Hệ điều hành",
+      "Đồ án cơ sở",
+      "Phương trình NCKH",
+      "Lập trình trên thiết bị di động",
+      "An toàn và bảo mật hệ thống"
+    ]
+  }
+]

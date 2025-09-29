@@ -1,0 +1,4 @@
+2110001|Nguyen Van|An|K21-CNTT1|15/03/2002|598665157|981571248|an.nguyen@school.edu.vn|Mạng máy tính,Hệ điều hành,Lập trình CSDL,Lập trình mạng,Đồ án cơ sở,Phương trình NCKH,Lập trình trên thiết bị di động,An toàn và bảo mật thông tin hệ thống
+2110002|Tran Thi|Bich|K21-CNTT2|22/07/2001|465135698|971747181|bich.tran@school.edu.vn|Đồ án cơ sở,Phương trình NCKH,An toàn và bảo mật thông tin hệ thống
+2110003|Le Hoang|Phuc|K21-CNTT3|05/12/2002|645841313|975221648|phuc.le@school.edu.vn|Mạng máy tính,Hệ điều hành,Đồ án cơ sở,Phương trình NCKH,Lập trình trên thiết bị di động,An toàn và bảo mật thông tin hệ thống
+2110004|Pham Minh|Chau|K21-CNTT4|30/01/2003|658161334|931445587|chau.pham@school.edu.vn|Mạng máy tính,Hệ điều hành
