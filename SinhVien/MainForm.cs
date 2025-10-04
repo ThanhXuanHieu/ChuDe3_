@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -233,29 +233,48 @@ namespace SinhVien
             {
                 using (var frm = new SearchForm())
                 {
-                    if (frm.ShowDialog(this) == DialogResult.OK)
-                    {
-                        currentStudents = qlSinhVien.TimKiem(frm.Ten, frm.HoTenLot, frm.Lop, frm.MSSV);
-                    }
-                    else
+                    if (frm.ShowDialog(this) != DialogResult.OK)
                     {
                         return;
                     }
-                }
-                RefreshDataGridView();
 
-                if (currentStudents.Count == 0)
-                {
-                    MessageBox.Show("Không tìm thấy sinh viên nào!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                }
-                else
-                {
-                    MessageBox.Show($"Tìm thấy {currentStudents.Count} sinh viên!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    // Kiểm tra thông tin tối thiểu để thêm mới
+                    if (string.IsNullOrWhiteSpace(frm.MSSV) ||
+                        string.IsNullOrWhiteSpace(frm.Ten) ||
+                        string.IsNullOrWhiteSpace(frm.Lop))
+                    {
+                        MessageBox.Show(
+                            "Vui lòng nhập đầy đủ MSSV, Tên và Lớp để thêm mới!",
+                            "Thiếu thông tin",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning);
+                        return;
+                    }
+
+                    // Tạo sinh viên mới từ thông tin trong SearchForm
+                    var newStudent = new Student(
+                        frm.MSSV,
+                        frm.HoTenLot,
+                        frm.Ten,
+                        frm.Lop,
+                        DateTime.Now,
+                        0,
+                        0,
+                        string.Empty,
+                        new List<string>()
+                    );
+
+                    // Thêm vào file hiện đang được chọn thông qua StudentManager hiện tại
+                    if (qlSinhVien.Them(newStudent))
+                    {
+                        MessageBox.Show("Đã thêm sinh viên mới vào file đang chọn!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        LoadData();
+                    }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Lỗi khi tìm kiếm: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Lỗi khi thêm sinh viên từ biểu mẫu tìm kiếm: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -819,7 +838,8 @@ namespace SinhVien
 
         private void btn_TimKiem_Click(object sender, EventArgs e)
         {
-            var frm = new SearchForm();
+            // Tái sử dụng cùng một luồng xử lý với nút Tìm kiếm chính
+            BtnTimKiem_Click(sender, e);
         }
 
         
